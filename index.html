@@ -13,14 +13,14 @@
     <section class="hero">
       <div class="container narrow center">
         <h1>Quick Sim2Deploy</h1>
-        <!-- <h1>Quick Sim2Deploy of Robot Trajectories with Accuracy Guarantees via Interval Arithmetic and Fisher Information Theory</h1> -->
+        <h2>of Robot Trajectories with Accuracy Guarantees via Interval Arithmetic and Fisher Information Theory</h2>
         <p class="authors">Anonymous Authors</p>
         <p class="venue">IEEE Transactions on Automation Science and Engineering</p>
 
         <div class="buttons">
-          <!-- <a class="button" href="https://github.com/YOUR_USERNAME/REPO_1" target="_blank" rel="noopener noreferrer"><span class="icon"><i class="fas fa-file-text"></i></span> <span>paper</span></a> -->
-          <a class="button" href="https://github.com/YOUR_USERNAME/REPO_1" target="_blank" rel="noopener noreferrer"><span class="icon"><i class="fab fa-github"></i></span> <span>quick_sim2deploy</span></a>
-          <a class="button" href="https://github.com/YOUR_USERNAME/REPO_2" target="_blank" rel="noopener noreferrer"><span class="icon"><i class="fab fa-github"></i></span> <span>quick_sim2deploy_ros2</span></a>
+          <a class="button" href="https://github.com/doubleblindreviewcode/quick_sim2deploy" target="_blank" rel="noopener noreferrer"><span class="icon"><i class="fab fa-github"></i></span> <span>quick_sim2deploy</span></a>
+          <a class="button" href="https://github.com/doubleblindreviewcode/quick_sim2deploy_ros2" target="_blank" rel="noopener noreferrer"><span class="icon"><i class="fab fa-github"></i></span> <span>quick_sim2deploy_ros2</span></a>
+          <a class="button" href="https://github.com/doubleblindreviewcode/quick_sim2deploy/data" target="_blank" rel="noopener noreferrer"><span class="icon"><i class="fas fa-folder-open"></i></span> <span>Data</span></a>
         </div>
       </div>
     </section>
@@ -53,11 +53,10 @@
 
     <section class="section alt">
       <div class="container">
-        <h2>Video</h2>
+        <!-- <h2>Video</h2> -->
         <div class="media-frame">
-          <video controls playsinline preload="metadata">
-            <source src="./static/videos/tase_video.mp4" type="video/mp4">
-            Your browser does not support the video tag.
+          <video controls autoplay muted loop playsinline preload="metadata">
+            <source src="./static/videos/quick_sim2deploy_video.mp4" type="video/mp4" alt="Quick Sim2Deploy Video">
           </video>
         </div>
       </div>
@@ -65,102 +64,97 @@
 
     <section class="section">
       <div class="container">
-        <h2>Supplementary Material</h2>
+        <h2>Additional Material</h2>
 
-        <h3>Sampling Method Comparison:</h3>
+        <h3>Sampling Methods Comparison:</h3>
         <h4>Rotational and Positional Bounds over Number of Points</h4>
-        <!-- <div class="figure-grid">
-           <figure>
-            <img class="result-figure clickable" src="./static/images/armadillo_method_comparison.svg" onclick="openLightbox(this.src)">
-            <figcaption>Armadillo Method Comparison</figcaption>
-          </figure>
-          <figure>
-            <img class="result-figure clickable" src="./static/images/bunny_method_comparison.svg" onclick="openLightbox(this.src)">
-            <figcaption>Bunny Method Comparison</figcaption>
-          </figure>
-          <figure>
-            <img class="result-figure clickable" src="./static/images/gear_casing_minkowski_method_comparison.svg" onclick="openLightbox(this.src)">
-            <figcaption>Gear Casing Method Comparison</figcaption>
-          </figure>
-          <figure>
-            <img class="result-figure clickable" src="./static/images/rear_mirror_mold_minkowski_method_comparison.svg" onclick="openLightbox(this.src)">
-            <figcaption>Rear Mirror Mold Method Comparison</figcaption>
-          </figure>
-          <figure class="center-last">
-            <img class="result-figure clickable" src="./static/images/matlab_logo_big_minkowski_method_comparison.svg" onclick="openLightbox(this.src)">
-            <figcaption>Jig Method Comparison</figcaption>
-          </figure>
-        </div>   -->
-
         <div class="carousel-wrapper">
-          <button class="carousel-btn left" onclick="moveCarousel(-1)">&#10094;</button>
+          <button class="carousel-btn left" onclick="moveCarousel(this, -1)">&#10094;</button>
          
-          <div class="carousel" id="resultsCarousel">
+          <div class="carousel">
             <figure class="carousel-item">
               <img class="result-figure clickable"
-                  src="./static/images/armadillo_grid.svg"
+                  src="./static/images/armadillo_bounds.png"
                   onclick="openLightbox(this.src)">
-              <figcaption>Armadillo Method Comparison</figcaption>
+              <figcaption>Armadillo</figcaption>
             </figure>
 
             <figure class="carousel-item">
               <img class="result-figure clickable"
-                  src="./static/images/bunny_grid.svg"
+                  src="./static/images/bunny_bounds.png"
                   onclick="openLightbox(this.src)">
-              <figcaption>Bunny Method Comparison</figcaption>
+              <figcaption>Bunny</figcaption>
             </figure>
 
             <figure class="carousel-item">
               <img class="result-figure clickable"
-                  src="./static/images/gear_casing_minkowski_grid.svg"
+                  src="./static/images/gear_bounds.png"
                   onclick="openLightbox(this.src)">
-              <figcaption>Gear Casing Method Comparison</figcaption>
+              <figcaption>Gear Casing</figcaption>
             </figure>
 
             <figure class="carousel-item">
               <img class="result-figure clickable"
-                  src="./static/images/rear_mirror_mold_minkowski_grid.svg"
+                  src="./static/images/mirror_bounds.png"
                   onclick="openLightbox(this.src)">
-              <figcaption>Rear Mirror Mold Method Comparison</figcaption>
+              <figcaption>Rear Mirror Mold</figcaption>
             </figure>
 
             <figure class="carousel-item">
               <img class="result-figure clickable"
-                  src="./static/images/matlab_logo_big_minkowski_grid.svg"
+                  src="./static/images/jig_bounds.png"
                   onclick="openLightbox(this.src)">
-              <figcaption>Jig Method Comparison</figcaption>
+              <figcaption>Jig</figcaption>
             </figure>
 
           </div>
 
-          <button class="carousel-btn right" onclick="moveCarousel(1)">&#10095;</button>
+          <button class="carousel-btn right" onclick="moveCarousel(this, 1)">&#10095;</button>
         </div>
 
+        <h4>Rotation and Position True Errors over Number of Points</h4>
+        <div class="carousel-wrapper">
+          <button class="carousel-btn left" onclick="moveCarousel(this, -1)">&#10094;</button>
+         
+          <div class="carousel">
+            <figure class="carousel-item">
+              <img class="result-figure clickable"
+                  src="./static/images/armadillo_errors.png"
+                  onclick="openLightbox(this.src)">
+              <figcaption>Armadillo</figcaption>
+            </figure>
 
+            <figure class="carousel-item">
+              <img class="result-figure clickable"
+                  src="./static/images/bunny_errors.png"
+                  onclick="openLightbox(this.src)">
+              <figcaption>Bunny</figcaption>
+            </figure>
 
-        <h3>Additional Table</h3>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>Method</th>
-                <th>Metric A</th>
-                <th>Metric B</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Baseline</td>
-                <td>0.82</td>
-                <td>14.3</td>
-              </tr>
-              <tr>
-                <td><strong>Ours</strong></td>
-                <td><strong>0.91</strong></td>
-                <td><strong>10.7</strong></td>
-              </tr>
-            </tbody>
-          </table>
+            <figure class="carousel-item">
+              <img class="result-figure clickable"
+                  src="./static/images/gear_errors.png"
+                  onclick="openLightbox(this.src)">
+              <figcaption>Gear Casing</figcaption>
+            </figure>
+
+            <figure class="carousel-item">
+              <img class="result-figure clickable"
+                  src="./static/images/mirror_errors.png"
+                  onclick="openLightbox(this.src)">
+              <figcaption>Rear Mirror Mold</figcaption>
+            </figure>
+
+            <figure class="carousel-item">
+              <img class="result-figure clickable"
+                  src="./static/images/jig_errors.png"
+                  onclick="openLightbox(this.src)">
+              <figcaption>Jig</figcaption>
+            </figure>
+
+          </div>
+
+          <button class="carousel-btn right" onclick="moveCarousel(this, 1)">&#10095;</button>
         </div>
       </div>
     </section>
@@ -168,7 +162,7 @@
 
   <footer>
     <div class="container narrow center">
-      <p>Website layout inspired by the Nerfies project page.</p>
+      <p>Website layout inspired by the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> project page.</p>
     </div>
   </footer>
 
@@ -184,30 +178,48 @@ function closeLightbox() {
 </script>
 
 <script>
-let currentIndex = 1;
+const carouselState = new WeakMap();
 
-const carousel = document.getElementById("resultsCarousel");
-const items = carousel.querySelectorAll(".carousel-item");
+function getCarouselIndex(wrapper, totalItems) {
+  if (!carouselState.has(wrapper)) {
+    carouselState.set(wrapper, Math.min(1, Math.max(0, totalItems - 1)));
+  }
+  return carouselState.get(wrapper);
+}
 
-function updateCarousel() {
+function setCarouselIndex(wrapper, index) {
+  carouselState.set(wrapper, index);
+}
+
+function updateCarousel(wrapper) {
+  const carousel = wrapper.querySelector(".carousel");
+  const items = carousel.querySelectorAll(".carousel-item");
+
+  if (!items.length) return;
+
+  const currentIndex = getCarouselIndex(wrapper, items.length);
+
   items.forEach((item, index) => {
     item.classList.toggle("active", index === currentIndex);
   });
 
   const itemWidth = items[0].offsetWidth;
   const gap = 24;
-
-  const carouselWidth = carousel.parentElement.offsetWidth;
-
-  const offset =
-    carouselWidth / 2
-    - itemWidth / 2
-    - currentIndex * (itemWidth + gap);
+  const carouselWidth = wrapper.offsetWidth;
+  const offset = carouselWidth / 2 - itemWidth / 2 - currentIndex * (itemWidth + gap);
 
   carousel.style.transform = `translateX(${offset}px)`;
 }
 
-function moveCarousel(direction) {
+function moveCarousel(button, direction) {
+  const wrapper = button.closest(".carousel-wrapper");
+  if (!wrapper) return;
+
+  const carousel = wrapper.querySelector(".carousel");
+  const items = carousel.querySelectorAll(".carousel-item");
+  if (!items.length) return;
+
+  let currentIndex = getCarouselIndex(wrapper, items.length);
   currentIndex += direction;
 
   if (currentIndex < 0) {
@@ -218,11 +230,18 @@ function moveCarousel(direction) {
     currentIndex = 0;
   }
 
-  updateCarousel();
+  setCarouselIndex(wrapper, currentIndex);
+  updateCarousel(wrapper);
 }
 
-window.addEventListener("load", updateCarousel);
-window.addEventListener("resize", updateCarousel);
+function updateAllCarousels() {
+  document.querySelectorAll(".carousel-wrapper").forEach((wrapper) => {
+    updateCarousel(wrapper);
+  });
+}
+
+window.addEventListener("load", updateAllCarousels);
+window.addEventListener("resize", updateAllCarousels);
 </script>
 
 <div id="lightbox" class="lightbox" onclick="closeLightbox()">
